@@ -1,3 +1,16 @@
+// Instruction opcodes
+`define OPCODE_OP       7'b0110011 // R-type
+`define OPCODE_OP_IMM   7'b0010011 // I-type, immediates
+`define OPCODE_LOAD     7'b0000011 // I-type, loads
+`define OPCODE_STORE    7'b0100011 // S-type
+`define OPCODE_BRANCH   7'b1100011 // B-type
+
+`define OPCODE_LUI      7'b0110111
+`define OPCODE_AUIPC    7'b0010111
+`define OPCODE_JAL      7'b1101111
+`define OPCODE_JALR     7'b1100111
+
+
 // R-type ALU operations
 `define ALU_ADD     4'b0001
 `define ALU_SUB     4'b0010
