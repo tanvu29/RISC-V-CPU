@@ -31,3 +31,21 @@
 `define BRANCH_GE   3'b101
 `define BRANCH_LTU  3'b110
 `define BRANCH_GEU  3'b111
+
+
+// ALU operation types
+`define CTL_ALU_ADD     2'b00
+`define CTL_ALU_BRANCH  2'b01
+`define CTL_ALU_OP      2'b10
+`define CTL_ALU_OP_IMM  2'b11
+
+
+// ALU funct3 interpretations
+`define FUNCT3_ALU_ADD_SUB  3'b000 // funct7 specifies add vs subtract
+`define FUNCT3_ALU_SLL      3'b001
+`define FUNCT3_ALU_SLT      3'b010
+`define FUNCT3_ALU_SLTU     3'b011
+`define FUNCT3_ALU_XOR      3'b100
+`define FUNCT3_ALU_SR       3'b101 // funct7 specifies logical vs arithmetic
+`define FUNCT3_ALU_OR       3'b110
+`define FUNCT3_ALU_AND      3'b111
