@@ -1,5 +1,6 @@
 `include "constants.sv"
 
+
 module alu (
     input logic [3:0] alu_function,
     input logic signed [31:0] operand_a,
