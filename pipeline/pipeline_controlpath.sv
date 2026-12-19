@@ -32,7 +32,7 @@ module pipeline_controlpath (
     logic [1:0] alu_op_type;
 
     pipeline_control pipeline_control(
-        .inst_opcode            (inst_opcode),
+        .instruction_opcode     (opcode),
         .take_branch            (take_branch),
         .branch_status          (branch_status),
         .want_stall             (want_stall),
