@@ -1,9 +1,9 @@
 
 
 module pipeline_controlpath (
-    input logic [6:0] opcode,
-    input logic [2:0] funct3,
-    input logic [6:0] funct7,
+    input logic [6:0] inst_opcode,
+    input logic [2:0] inst_funct3,
+    input logic [6:0] inst_funct7,
 
     input logic zero,
     input logic negative,
@@ -32,7 +32,7 @@ module pipeline_controlpath (
     logic [1:0] alu_op_type;
 
     pipeline_control pipeline_control(
-        .instruction_opcode     (opcode),
+        .instruction_opcode     (inst_opcode),
         .take_branch            (take_branch),
         .branch_status          (branch_status),
         .want_stall             (want_stall),
@@ -55,14 +55,14 @@ module pipeline_controlpath (
         .negative       (negative),
         .carry          (carry),
         .overflow       (overflow),
-        .funct3         (funct3),
+        .funct3         (inst_funct3),
         .take_branch    (take_branch)
     );
 
     alu_control alu_control(
         .alu_op_type    (alu_op_type),
-        .funct3         (funct3),
-        .funct7         (funct7),
+        .funct3         (inst_funct3),
+        .funct7         (inst_funct7),
         .alu_function   (alu_function)
     );
 
