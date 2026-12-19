@@ -49,3 +49,28 @@
 `define FUNCT3_ALU_SR       3'b101 // funct7 specifies logical vs arithmetic
 `define FUNCT3_ALU_OR       3'b110
 `define FUNCT3_ALU_AND      3'b111
+
+
+// Register data sources
+`define CTL_WRITEBACK_ALU   3'b000
+`define CTL_WRITEBACK_DATA  3'b001
+`define CTL_WRITEBACK_PC4   3'b010
+`define CTL_WRITEBACK_IMM   3'b011
+
+
+// ALU 1st operand source
+`define CTL_ALU_A_RS1   1'b0
+`define CTL_ALU_A_PC    1'b1
+
+
+// ALU 2nd operand source
+`define CTL_ALU_B_RS2   1'b0
+`define CTL_ALU_B_IMM   1'b1
+
+
+// PC source
+`define CTL_PC_PC4      2'b00
+`define CTL_PC_PC_IMM   2'b01
+`define CTL_PC_RS1_IMM  2'b10
+`define CTL_PC_PC4_BR   2'b11
+
